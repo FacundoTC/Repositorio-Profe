@@ -1,0 +1,16 @@
+body{
+    background-color: bisque;
+    font-family: sans-serif;
+}
+
+header{
+    background-color: darkcyan;
+    color:white;
+    text-align: center;
+}
+
+footer{
+    background-color: black;
+    color: white;
+    text-align:center;
+}
